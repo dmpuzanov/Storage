@@ -1,0 +1,6 @@
+{
+  "name": "PVZ.FLOW - Складской учёт и фулфилмент",
+  "description": "Система поштучного учёта товаров, референтных записей, тарификации хранения, расчёта мотивации и биллинга для ПВЗ фулфилмента Wildberries ИП Пузанова Т.Ю.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
